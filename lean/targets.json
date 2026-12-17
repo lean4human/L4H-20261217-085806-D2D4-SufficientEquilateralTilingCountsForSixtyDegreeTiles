@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-085806-D2D4-SufficientEquilateralTilingCountsForSixtyDegreeTiles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2edb0d23aafd8c514a00148d1aa4a081a9a821280e86619c58cf49783be9aa7f",
+      "source": {
+        "revision": "71ca87a5c337472f639a2d595d2a029bbd27c916",
+        "path": "README.md",
+        "sha256": "e8c33e6b071c36411848ea335176de2a73c98a84bb08b76f2bdd8e5bec9508c8",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 3.2, Theorem 5 and Figure 6, printed and PDF page 7. The tile assumptions and the three-trapezoid assembly in Figure 5 appear on page 6.",
+        "prior_credit": "Yan X Zhang proves the sufficient range in Theorem 5 by tiling three ideal trapezoids and assembling them into an equilateral triangle. The area ratio gives the exact count."
+      },
+      "reading": {
+        "en": {
+          "statement": "Set\n$$M=3\\left\\lceil\\frac{a^2+b^2-a-b}{ab}\\right\\rceil.$$\nFor every integer $m\\ge M$, there exists an equilateral triangle of side length $mab$ tiled by exactly $m^2ab$ congruent copies of the tile with side lengths $(a,b,c)$.",
+          "title": "Zhang’s sufficient tiling counts for equilateral triangles with sixty-degree tiles",
+          "value": "The statement records an explicit threshold and the exact outer side length and tile count achieved for every eligible multiplier. It captures a family of tilings relevant to Erdős Problem 634."
+        },
+        "zh": {
+          "statement": "令\n$$M=3\\left\\lceil\\frac{a^2+b^2-a-b}{ab}\\right\\rceil.$$\n对每个整数 $m\\ge M$，存在一个边长为 $mab$ 的等边三角形，可由恰好 $m^2ab$ 个与边长为 $(a,b,c)$ 的铺块全等的三角形铺满。",
+          "title": "Zhang 的六十度三角形铺满等边三角形的充分块数",
+          "value": "这项命题给出明确的倍数门槛，并为每个达到门槛的倍数同时确定外部等边三角形的边长和铺块数。它记录了 Erdős 第 634 题中的一族可实现铺砌。"
+        }
+      }
+    }
+  }
 }
